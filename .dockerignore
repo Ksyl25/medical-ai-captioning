@@ -1,0 +1,14 @@
+.git
+.env
+.env.*
+*.pt
+*.pth
+*.onnx
+*.engine
+data/
+results/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+

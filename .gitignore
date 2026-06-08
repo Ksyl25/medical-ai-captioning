@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Data and large model artifacts
+data/*
+!data/README.md
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Runtime outputs
+results/annotated/*
+results/reports/*
+!results/annotated/.gitkeep
+!results/reports/.gitkeep
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
