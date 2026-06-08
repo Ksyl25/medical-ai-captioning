@@ -1,8 +1,6 @@
 # medical-ai-captioning
 
-Professional portfolio project for chest X-ray anomaly detection and cautious medical report generation.
-
-This repository was built from an existing medical captioning notebook, project report, and YOLO training runs. It reuses the trained VinBigData YOLO outputs and does not retrain models.
+project for chest X-ray anomaly detection and cautious medical report generation.
 
 ![Example YOLO prediction](docs/screenshots/example_prediction.jpg)
 
